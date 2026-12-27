@@ -1,0 +1,8 @@
+A lightly damped step response, sixth upward crossing
+Vdrive in 0 PWL(0 0 50p 0 60p 1)
+Rs in a 0.5
+L1 a out 1n
+C1 out 0 1p
+.tran 10p 5n 0 100p
+.meas tran flight TRIG v(in) VAL=0.5 RISE=1 TARG v(out) VAL=1 RISE=6
+.end

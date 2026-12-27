@@ -1,0 +1,12 @@
+Holdout 12_difference
+.include "amp.inc"
+
+Va a 0 sin(.2 .3 6MEG)
+Vb b 0 sin(.2 .1 11MEG)
+R1 a m 3k
+R2 m out 6k
+R3 b p 3k
+R4 p 0 6k
+X1 p m out oa
+.tran 3.8n 380n 0 3.8n
+.end

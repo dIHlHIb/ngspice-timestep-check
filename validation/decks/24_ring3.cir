@@ -1,0 +1,17 @@
+Holdout 24_ring3
+.include mos.inc
+Vdd vdd 0 1.5
+.subckt inv i o v
+Mn o i 0 0 nn l=.5u w=4u
+Mp o i v v pp l=.5u w=8u
+.ends inv
+
+X1 out a vdd inv
+X2 a b vdd inv
+X3 b out vdd inv
+Ca a 0 150f
+Cb b 0 150f
+Co out 0 150f
+I1 0 out pwl(0 0 .4n 0 .45n .55m 1.05n .55m 1.1n 0)
+.tran 0.14n 14n 0 0.14n
+.end

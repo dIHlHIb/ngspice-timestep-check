@@ -1,0 +1,6 @@
+Holdout 03_ac_coupled
+Vin in 0 pulse(0 1 4n 3n 2n 34n 120n)
+C1 in out 8p
+R1 out 0 3k
+.tran 0.95n 95n 0 0.95n
+.end

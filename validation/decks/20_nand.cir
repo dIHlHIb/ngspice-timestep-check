@@ -1,0 +1,14 @@
+Holdout 20_nand
+.include mos.inc
+Vdd vdd 0 1.5
+Vin in 0 pwl(0 0 1n 0 1.8n 1.5)
+
+Vb b 0 1.5
+M1 out in m 0 nn w=6u l=.5u
+M2 m b 0 0 nn w=6u l=.5u
+M3 out in vdd vdd pp w=8u l=.5u
+M4 out b vdd vdd pp w=8u l=.5u
+Cm m 0 35f
+Cl out 0 250f
+.tran 0.14n 14n 0 0.14n
+.end

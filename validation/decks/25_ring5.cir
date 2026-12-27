@@ -1,0 +1,20 @@
+Holdout 25_ring5
+.include mos.inc
+Vdd vdd 0 1.5
+.subckt inv i o v
+Mn o i 0 0 n3 l=.5u w=4u
+Mp o i v v p3 l=.5u w=8u
+.ends inv
+X0 q4 q0 vdd inv
+C0 q0 0 80f
+X1 q0 q1 vdd inv
+C1 q1 0 83f
+X2 q1 q2 vdd inv
+C2 q2 0 86f
+X3 q2 q3 vdd inv
+C3 q3 0 89f
+X4 q3 q4 vdd inv
+C4 q4 0 92f
+I1 0 q0 pwl(0 0 .3n 0 .45n .8m .78n .8m .83n 0)
+.tran 0.2n 20n 0 0.2n
+.end

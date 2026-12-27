@@ -1,0 +1,7 @@
+Holdout 17_varactor
+.model var d(is=2e-13 cjo=40p vj=.7 m=.42)
+V1 in 0 pwl(0 .1 5n .1 9n 2)
+R1 in out 1.8k
+D1 0 out var
+.tran 1.55n 155n 0 1.55n
+.end

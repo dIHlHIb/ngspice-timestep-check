@@ -1,0 +1,10 @@
+Holdout 07_transformer
+Vin in 0 PWL(0 0 5n 0 7n 1)
+Rs in pri 120
+Lp pri 0 900n
+Ls out 0 2u
+K12 Lp Ls .83
+Rload out 0 650
+Cload out 0 14p
+.tran 1.8n 180n 0 1.8n
+.end

@@ -1,0 +1,10 @@
+Holdout 26_source_follower
+.include mos.inc
+Vdd vdd 0 1.5
+
+Vin in 0 pwl(0 .45 3n .45 6n 1.48)
+M1 vdd in out 0 n3 l=.5u w=9u
+R1 out 0 10k
+C1 out 0 1p
+.tran 0.38n 38n 0 0.38n
+.end

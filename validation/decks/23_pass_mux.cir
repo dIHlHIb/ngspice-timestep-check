@@ -1,0 +1,18 @@
+Holdout 23_pass_mux
+.include mos.inc
+Vdd vdd 0 1.5
+.subckt inv i o v
+Mn o i 0 0 nn l=.5u w=4u
+Mp o i v v pp l=.5u w=8u
+.ends inv
+Vin in 0 pwl(0 0 1n 0 1.8n 1.5)
+
+X1 in nb vdd inv
+C1 nb 0 70f
+M1 out in vdd 0 nn w=5u l=.5u
+M2 out nb vdd vdd pp w=10u l=.5u
+M3 out nb 0 0 nn w=5u l=.5u
+M4 out in 0 vdd pp w=10u l=.5u
+Cl out 0 300f
+.tran 0.18n 18n 0 0.18n
+.end

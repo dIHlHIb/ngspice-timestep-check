@@ -1,0 +1,10 @@
+Holdout 16_limiter
+.model dd d(is=2e-12 n=1.2 rs=.9 cjo=2p tt=.3n)
+
+V1 in 0 sin(0 1.2 8MEG)
+Rs in out 380
+D1 0 out dd
+D2 out 0 dd
+C1 out 0 13p
+.tran 5.2n 520n 0 5.2n
+.end

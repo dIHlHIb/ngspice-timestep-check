@@ -1,0 +1,10 @@
+Holdout 04_crosstalk
+Vin in 0 PWL(0 0 5n 0 7n 1)
+Ra in a 80
+Ca a 0 13p
+Cc a b 7p
+Rb b 0 1500
+Rv b out 500
+Cv out 0 10p
+.tran 0.9n 90n 0 0.9n
+.end

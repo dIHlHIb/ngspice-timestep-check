@@ -1,0 +1,11 @@
+Holdout 08_twin_t
+V1 in 0 sin(0 1 5MEG)
+Ra in a 1k
+Rb a out 1k
+Ca a 0 64p
+Cb in b 32p
+Cc b out 32p
+Rc b 0 500
+Rl out 0 50k
+.tran 5n 500n 0 5n
+.end

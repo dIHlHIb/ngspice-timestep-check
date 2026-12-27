@@ -1,0 +1,10 @@
+Holdout 10_integrator
+.include "amp.inc"
+
+V1 in 0 pulse(0 .2 30n 7n 7n 360n 980n)
+Ri in m 2k
+Cf m out 120p
+Rf m out 400k
+X1 0 m out oa
+.tran 9n 900n 0 9n
+.end

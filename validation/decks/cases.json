@@ -1,0 +1,182 @@
+[
+  {
+    "key": "01_lowpass",
+    "family": "RC",
+    "stop": 9.000000000000001e-08,
+    "measure": "FIND v(out) AT=28.63n"
+  },
+  {
+    "key": "02_ladder",
+    "family": "RC",
+    "stop": 1.3e-07,
+    "measure": "TRIG v(in) VAL=0.5 RISE=1 TARG v(out) VAL=0.5 RISE=1"
+  },
+  {
+    "key": "03_ac_coupled",
+    "family": "RC",
+    "stop": 9.5e-08,
+    "measure": "FIND v(out) AT=48.78n"
+  },
+  {
+    "key": "04_crosstalk",
+    "family": "coupling",
+    "stop": 9.000000000000001e-08,
+    "measure": "FIND v(out) AT=14.93n"
+  },
+  {
+    "key": "05_current_sense",
+    "family": "RL",
+    "stop": 5.0000000000000004e-08,
+    "measure": "TRIG v(in) VAL=0.5 RISE=1 TARG v(out) VAL=0.5 RISE=1"
+  },
+  {
+    "key": "06_bandpass",
+    "family": "RLC",
+    "stop": 4.2e-07,
+    "measure": "FIND v(out) AT=374.621n"
+  },
+  {
+    "key": "07_transformer",
+    "family": "coupling",
+    "stop": 1.8000000000000002e-07,
+    "measure": "FIND v(out) AT=24.13n"
+  },
+  {
+    "key": "08_twin_t",
+    "family": "filter",
+    "stop": 5.000000000000001e-07,
+    "measure": "FIND v(out) AT=338.104n"
+  },
+  {
+    "key": "09_parallel_tank",
+    "family": "RLC",
+    "stop": 1.8000000000000002e-07,
+    "measure": "FIND v(a) AT=96.295n"
+  },
+  {
+    "key": "10_integrator",
+    "family": "op amp",
+    "stop": 9.000000000000001e-07,
+    "measure": "FIND v(out) AT=280.2n"
+  },
+  {
+    "key": "11_noninverting",
+    "family": "op amp",
+    "stop": 2.1e-07,
+    "measure": "TRIG v(in) VAL=0.5 RISE=1 TARG v(out) VAL=0.5 RISE=1"
+  },
+  {
+    "key": "12_difference",
+    "family": "op amp",
+    "stop": 3.8e-07,
+    "measure": "FIND v(out) AT=322.23n"
+  },
+  {
+    "key": "13_sallen_key",
+    "family": "op amp",
+    "stop": 8.5e-07,
+    "measure": "TRIG v(in) VAL=0.5 RISE=1 TARG v(out) VAL=0.5 RISE=1"
+  },
+  {
+    "key": "14_half_wave",
+    "family": "rectifier",
+    "stop": 2.5e-06,
+    "measure": "FIND v(out) AT=2231.4n"
+  },
+  {
+    "key": "15_bridge",
+    "family": "rectifier",
+    "stop": 3.2000000000000003e-06,
+    "measure": "FIND v(out) AT=2923.4n"
+  },
+  {
+    "key": "16_limiter",
+    "family": "diode",
+    "stop": 5.2e-07,
+    "measure": "FIND v(out) AT=452.75n"
+  },
+  {
+    "key": "17_varactor",
+    "family": "diode",
+    "stop": 1.55e-07,
+    "measure": "TRIG v(in) VAL=0.5 RISE=1 TARG v(out) VAL=0.5 RISE=1"
+  },
+  {
+    "key": "18_buck",
+    "family": "converter",
+    "stop": 3e-06,
+    "measure": "FIND v(out) AT=2726.3n"
+  },
+  {
+    "key": "19_inverter",
+    "family": "MOS1",
+    "stop": 1e-08,
+    "measure": "TRIG v(in) VAL=0.75 RISE=1 TARG v(out) VAL=0.75 FALL=1"
+  },
+  {
+    "key": "20_nand",
+    "family": "MOS1",
+    "stop": 1.4000000000000001e-08,
+    "measure": "TRIG v(in) VAL=0.75 RISE=1 TARG v(out) VAL=0.75 FALL=1"
+  },
+  {
+    "key": "21_nor_buffer",
+    "family": "MOS3",
+    "stop": 1.9e-08,
+    "measure": "TRIG v(in) VAL=0.75 RISE=1 TARG v(out) VAL=0.75 RISE=1"
+  },
+  {
+    "key": "22_sample_hold",
+    "family": "MOS3",
+    "stop": 4.1e-08,
+    "measure": "FIND v(out) AT=36.113n"
+  },
+  {
+    "key": "23_pass_mux",
+    "family": "MOS1",
+    "stop": 1.8000000000000002e-08,
+    "measure": "TRIG v(in) VAL=0.75 RISE=1 TARG v(out) VAL=0.75 RISE=1"
+  },
+  {
+    "key": "24_ring3",
+    "family": "ring",
+    "stop": 1.4000000000000001e-08,
+    "measure": "TRIG v(out) VAL=0.75 RISE=2 TARG v(out) VAL=0.75 RISE=5"
+  },
+  {
+    "key": "25_ring5",
+    "family": "ring",
+    "stop": 2e-08,
+    "measure": "TRIG v(q0) VAL=0.75 RISE=2 TARG v(q0) VAL=0.75 RISE=6"
+  },
+  {
+    "key": "26_source_follower",
+    "family": "MOS3",
+    "stop": 3.8e-08,
+    "measure": "TRIG v(in) VAL=0.5 RISE=1 TARG v(out) VAL=0.5 RISE=1"
+  },
+  {
+    "key": "27_common_emitter",
+    "family": "bipolar",
+    "stop": 3.4000000000000003e-07,
+    "measure": "FIND v(out) AT=276.53n"
+  },
+  {
+    "key": "28_emitter_follower",
+    "family": "bipolar",
+    "stop": 3.2e-07,
+    "measure": "TRIG v(a) VAL=1.3 RISE=1 TARG v(out) VAL=1.3 RISE=1"
+  },
+  {
+    "key": "29_diff_pair",
+    "family": "bipolar",
+    "stop": 1.7000000000000001e-07,
+    "measure": "FIND v(out) AT=123.7n"
+  },
+  {
+    "key": "30_current_mirror",
+    "family": "bipolar",
+    "stop": 3.9e-07,
+    "measure": "FIND v(out) AT=184.1n"
+  }
+]

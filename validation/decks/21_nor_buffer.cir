@@ -1,0 +1,16 @@
+Holdout 21_nor_buffer
+.include mos.inc
+Vdd vdd 0 1.5
+Vin in 0 pwl(0 0 1n 0 1.8n 1.5)
+
+M1 a in 0 0 n3 w=5u l=.6u
+M2 a 0 0 0 n3 w=5u l=.6u
+M3 a in m vdd p3 w=8u l=.6u
+M4 m 0 vdd vdd p3 w=8u l=.6u
+M5 out a 0 0 n3 w=3u l=.6u
+M6 out a vdd vdd p3 w=7u l=.6u
+Ca a 0 120f
+Cm m 0 30f
+Cl out 0 260f
+.tran 0.19n 19n 0 0.19n
+.end

@@ -1,0 +1,12 @@
+Holdout 27_common_emitter
+.model np npn(is=1e-15 bf=145 vaf=70 cje=3p cjc=1p tf=.25n tr=5n)
+Vcc vcc 0 5
+
+Vin b0 0 sin(.78 .075 7MEG)
+Rb b0 b 3k
+Q1 out b e np
+Re e 0 150
+Rc vcc out 2200
+C1 out 0 6p
+.tran 3.4n 340n 0 3.4n
+.end

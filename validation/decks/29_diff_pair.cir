@@ -1,0 +1,14 @@
+Holdout 29_diff_pair
+.model np npn(is=1e-15 bf=145 vaf=70 cje=3p cjc=1p tf=.25n tr=5n)
+Vcc vcc 0 5
+
+Va a 0 sin(1.4 .06 17MEG)
+Vb b 0 1.4
+Q1 out a e np
+Q2 y b e np
+It e 0 1m
+R1 vcc out 3k
+R2 vcc y 3k
+C1 out 0 5p
+.tran 1.7n 170n 0 1.7n
+.end

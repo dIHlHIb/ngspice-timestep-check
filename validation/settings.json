@@ -1,0 +1,64 @@
+[
+ [
+  "default",
+  100,
+  {}
+ ],
+ [
+  "loose",
+  60,
+  {
+   "reltol": ".01",
+   "trtol": "14",
+   "vntol": "1e-5"
+  }
+ ],
+ [
+  "gear",
+  133,
+  {
+   "method": "gear",
+   "reltol": ".003"
+  }
+ ],
+ [
+  "adaptive",
+  80,
+  {
+   "reltol": "1e-4",
+   "trtol": "1",
+   "chgtol": "1e-18",
+   "vntol": "1e-7"
+  }
+ ],
+ [
+  "fine",
+  901,
+  {}
+ ],
+ [
+  "be",
+  319,
+  {
+   "maxord": "1",
+   "reltol": ".005"
+  }
+ ],
+ [
+  "gear_fine",
+  723,
+  {
+   "method": "gear",
+   "reltol": "5e-4"
+  }
+ ],
+ [
+  "loose_fine",
+  355,
+  {
+   "reltol": ".02",
+   "trtol": "20",
+   "vntol": "2e-5"
+  }
+ ]
+]

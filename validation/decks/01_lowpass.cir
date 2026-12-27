@@ -1,0 +1,11 @@
+Holdout 01_lowpass
+Vin in 0 PWL(0 0 5n 0 7n 1)
+.param tauR=2k
+R1 in out {tauR}
+C1 out 0 9p
+.tran 0.9n 90n 0 0.9n
+.control
+run
+quit
+.endc
+.end

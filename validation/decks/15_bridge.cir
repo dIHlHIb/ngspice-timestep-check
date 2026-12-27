@@ -1,0 +1,14 @@
+Holdout 15_bridge
+.model dd d(is=2e-12 n=1.2 rs=.9 cjo=2p tt=.3n)
+
+V1 s b sin(0 3.2 1MEG)
+R1 s a 46
+Rref b 0 1MEG
+D1 a out dd
+D2 b out dd
+D3 0 a dd
+D4 0 b dd
+Rload out 0 1800
+Co out 0 470p
+.tran 32n 3200n 0 32n
+.end

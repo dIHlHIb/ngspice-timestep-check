@@ -1,0 +1,7 @@
+Holdout 05_current_sense
+Vin in 0 PWL(0 0 5n 0 7n 1)
+Ls in a 120n
+Rs a out 2
+Rsh out 0 15
+.tran 0.5n 50n 0 0.5n
+.end

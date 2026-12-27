@@ -1,0 +1,11 @@
+Holdout 18_buck
+.model dd d(is=2e-12 n=1.2 rs=.9 cjo=2p tt=.3n)
+
+Vsw drv 0 pulse(0 5 100n 6n 6n 220n 500n)
+Rs drv sw 1.7
+Dfree 0 sw dd
+L1 sw out 2.7u
+C1 out 0 27n
+Rload out 0 11
+.tran 30n 3000n 0 30n
+.end

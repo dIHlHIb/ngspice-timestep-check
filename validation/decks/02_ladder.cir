@@ -1,0 +1,10 @@
+Holdout 02_ladder
+Vin in 0 PWL(0 0 5n 0 7n 1)
+R1 in a 810
+C1 a 0 4p
+R2 a b 1.3k
+C2 b 0 1p
+R3 b out 710
+C3 out 0 6p
+.tran 1.3n 130n 0 1.3n
+.end

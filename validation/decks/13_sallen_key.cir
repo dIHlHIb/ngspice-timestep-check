@@ -1,0 +1,10 @@
+Holdout 13_sallen_key
+.include "amp.inc"
+Vin in 0 PWL(0 0 5n 0 7n 1)
+R1 in a 1k
+R2 a b 1k
+C1 a out 100p
+C2 b 0 47p
+X1 b out out oa
+.tran 8.5n 850n 0 8.5n
+.end

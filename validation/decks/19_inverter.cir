@@ -1,0 +1,13 @@
+Holdout 19_inverter
+.include mos.inc
+Vdd vdd 0 1.5
+.subckt inv i o v
+Mn o i 0 0 nn l=.5u w=4u
+Mp o i v v pp l=.5u w=8u
+.ends inv
+Vin in 0 pwl(0 0 1n 0 1.8n 1.5)
+
+X1 in out vdd inv
+Cl out 0 190f
+.tran 0.1n 10n 0 0.1n
+.end

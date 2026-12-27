@@ -1,0 +1,7 @@
+Holdout 06_bandpass
+V1 in 0 sin(0 0.4 27MEG)
+L1 in a 600n
+C1 a out 60p
+R1 out 0 31
+.tran 4.2n 420n 0 4.2n
+.end

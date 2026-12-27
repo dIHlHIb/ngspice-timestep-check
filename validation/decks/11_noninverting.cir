@@ -1,0 +1,9 @@
+Holdout 11_noninverting
+.include "amp.inc"
+Vin in 0 PWL(0 0 5n 0 7n 1)
+R1 m 0 4k
+Rf m out 12k
+X1 in m out oa
+Cl out 0 25p
+.tran 2.1n 210n 0 2.1n
+.end

@@ -1,0 +1,11 @@
+Holdout 28_emitter_follower
+.model np npn(is=1e-15 bf=145 vaf=70 cje=3p cjc=1p tf=.25n tr=5n)
+Vcc vcc 0 5
+
+Vin a 0 pwl(0 .6 9n .6 28n 3)
+Rb a b 900
+Q1 vcc b out np
+Re out 0 2200
+C1 out 0 120p
+.tran 3.2n 320n 0 3.2n
+.end

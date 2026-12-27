@@ -1,0 +1,10 @@
+Holdout 14_half_wave
+.model dd d(is=2e-12 n=1.2 rs=.9 cjo=2p tt=.3n)
+
+V1 s 0 sin(0 2.4 1MEG)
+R1 s a 70
+D1 a out dd
+R2 out 0 500
+Cl out 0 100p
+.tran 25n 2500n 0 25n
+.end

@@ -1,0 +1,11 @@
+Holdout 22_sample_hold
+.include mos.inc
+Vdd vdd 0 1.5
+
+Vg g 0 pulse(0 1.5 2n 1n 1n 21n 60n)
+V1 in 0 sin(.62 .45 41MEG)
+Mn out g in 0 n3 w=12u l=.5u
+Cl out 0 1p
+Rleak out 0 20MEG
+.tran 0.41n 41n 0 0.41n
+.end
