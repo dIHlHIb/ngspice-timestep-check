@@ -2,7 +2,7 @@
 
 Halve the maximum time step and the delay can stay **exactly the same and be 60 ps wrong**.
 
-**For a quick yes/no, one tight run is enough:** in our 240 tests it was faster than this script and got every limit decision right. Use Stepcheck when you want a sharper value with an empirical error estimate.
+**One tight run got all 240 tested limit decisions right** and was faster than this script. Use Stepcheck when you want a sharper value with an empirical error estimate.
 
 With Python 3.9+ and ngspice on PATH, run this from the folder containing the script.
 
@@ -28,4 +28,4 @@ Use only decks you trust (some ngspice models can start programs). They must be 
 
 On [240 settings of 30 circuits](validation/RESULTS.md) it returned 220 estimates. **One uncertainty missed**, on a MOS NOR buffer. It declined 20 estimates and six more limit decisions. A different limit on the missed case gives a false WITHIN. The interval is empirical. A pulse much shorter than the steps can be missed by every run. The script then says WITHIN although the answer is completely wrong. 
 
-AI wrote the code, test circuits and documentation. This version has had **no human review**. Do not use it alone for sign-off. MIT licence.
+By dIHlHIb. AI systems wrote the code, test circuits and documentation. This version has had **no human review**. Do not use it alone for sign-off. MIT licence.
